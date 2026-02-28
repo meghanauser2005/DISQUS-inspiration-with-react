@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Whisper&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.header{
+  background-color: aliceblue;
+  height: 100px;
+  display:flex;
+  justify-content:space-evenly;
+  align-items: center;
+  position: fixed;
+  left:0;
+  right:0;
+  width:100%;
+  z-index: 1000;
+}
+.menu{
+  display: flex;
+  gap: 40px;
+}
+.end{
+  border: 1px solid blue;
+  background-color: blue;
+  width:100px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: aliceblue;
+}
+.tablecontainer{
+  width:50%;
+  height:50vh;
+  display:flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+  position: absolute;
+  right:10px;
+}
+.get{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* border:1px solid black; */
+}
+.comment{
+  border: 1px solid white;
+  width:1400px;
+  height: 600px;
+}
+.line{
+  margin-top: 250px;
+  margin-left: 50px;
+}
+.line1{
+  margin-left: 50px;
+}
+.start{
+  margin-left: 90px ;
+  border: 1px solid blue;
+  background-color: blue;
+  width:130px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: aliceblue;
+}
+.comphoto{
+  width:50vw;
+  position: absolute;
+  top:50px;
+  right:40px;
+}
+.photo{
+  width:60%;
+  height: auto;
+}
+.symbol{
+  color:red;
+  font-size: 1.5rem;
+  position: relative;
+  left: 25px;
+  bottom:3px;
+}
+.poll{
+  color:brown;
+  font-size: 1.3rem;
+  position: relative;
+  left:25px;
+}
+.price{
+  color:crimson;
+  font-size: 1.3rem;
+  position: relative;
+  left: 25px;
+}
+.res{
+  color: darkgreen;
+  font-size: 1.3rem;
+  position: relative;
+  left: 25px;
+}
+.about{
+  color:chocolate;
+  font-size: 1.3rem;
+  position: relative;
+  left: 25px;
+}
+.contact{
+  color:darkorange;
+  font-size: 1.3rem;
+  position: relative;
+  left: 25px;
+}
+.pers{
+  color:goldenrod;
+  font-size: 1.3rem;
+  position: relative;
+  left: 25px;
+}
+.Step1{
+  display:flex;
+  flex-direction: column;
+  width: 800px;
+  height:500px;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 100px;
+  left: 400px;
+}
+.one{
+  position: absolute;
+  top: 90px;
+}
+.two{
+  position: absolute;
+  top: 130px;
+}
+.three{
+  position: absolute;
+  top: 200px;
+}
+.fill{
+  position: absolute;
+  top: 350px;
+  border: 1px solid blue;
+  background-color: blue;
+  width:150px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: aliceblue;
+}
+.Step2{
+  width:70vw;
+  position: absolute;
+  top:530px;
+  /* left:230px; */
+  /* border: 1px solid red; */
+}
+.Step3{
+  position: absolute;
+  top:1300px;
+  width:98vw;
+  height:600px;
+  color: darkslateblue;
+}
+.pic{
+  position: absolute;
+  top:50px;
+}
+.pict{
+  width:45vw;
+  height:33vw;
+}
+.para{
+  position: absolute;
+  right:10px;
+  top:55px;
+}
