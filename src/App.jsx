@@ -9,9 +9,8 @@ const App = () => {
   return (
     <div>
       <Header/>
-    {/* <Landing/> */}
     <Routes>
-      <Route path='/' element={<Step1/>} />
+      <Route path='/' element={<Landing/>} />
         <Route path='/comments' element={<Com/>}/>
       </Routes>
       
